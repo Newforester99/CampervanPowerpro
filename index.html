@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CamperPower Pro</title>
+
+<link rel="stylesheet" href="css/main.css">
+
+<link rel="icon" href="images/icon.png">
+
+</head>
+
+<body>
+
+<div id="loadingScreen">
+
+    <div class="loader">
+        <div class="spinner"></div>
+        <h1>CamperPower Pro</h1>
+        <p>Loading...</p>
+    </div>
+
+</div>
+
+<div id="app">
+
+<header>
+
+<div class="logo">
+
+<h1>CamperPower Pro</h1>
+
+<p>Professional Electrical Utilities for Campervans & Motorhomes</p>
+
+</div>
+
+<div class="headerStatus">
+
+<div class="statusCard">
+
+<div class="statusLabel">Battery</div>
+
+<div id="headerBattery">--%</div>
+
+</div>
+
+<div class="statusCard">
+
+<div class="statusLabel">Solar</div>
+
+<div id="headerSolar">0W</div>
+
+</div>
+
+<div class="statusCard">
+
+<div class="statusLabel">Runtime</div>
+
+<div id="headerRuntime">--</div>
+
+</div>
+
+</div>
+
+</header>
+
+<div id="mainContainer">
+
+<nav id="sidebar">
+
+<div class="profile">
+
+<h2>Vehicle Profile</h2>
+
+<select id="profileSelect">
+
+<option>Default Vehicle</option>
+
+</select>
+
+<button id="newProfileBtn">
+New Profile
+</button>
+
+</div>
+
+<hr>
+
+<div class="menuSection">
+
+<h3>Electrical</h3>
+
+<button class="menuButton" data-page="dashboard">
+Dashboard
+</button>
+
+<button class="menuButton" data-page="runtime">
+Battery Runtime
+</button>
+
+<button class="menuButton" data-page="soc">
+Battery State of Charge
+</button>
+
+<button class="menuButton" data-page="solarSize">
+Solar Panel Size
+</button>
+
+<button class="menuButton" data-page="solarCharge">
+Solar Charge Time
+</button>
+
+<button class="menuButton" data-page="inverter">
+Inverter Size
+</button>
+
+<button class="menuButton" data-page="batteryCharge">
+Battery Charge Time
+</button>
+
+<button class="menuButton" data-page="voltageDrop">
+Voltage Drop
+</button>
+
+<button class="menuButton" data-page="cables">
+Cable Size
+</button>
+
+<button class="menuButton" data-page="fuses">
+Fuse Size
+</button>
+
+</div>
+
+<div class="menuSection">
+
+<h3>Camping</h3>
+
+<button class="menuButton" data-page="water">
+Water Usage
+</button>
+
+<button class="menuButton" data-page="gas">
+Gas Runtime
+</button>
+
+<button class="menuButton" data-page="payload">
+Payload
+</button>
+
+<button class="menuButton" data-page="planner">
+Off-grid Planner
+</button>
+
+</div>
+
+<div class="menuSection">
+
+<h3>Reports</h3>
+
+<button class="menuButton" data-page="reports">
+Reports
+</button>
+
+<button class="menuButton" data-page="profiles">
+Saved Profiles
+</button>
+
+</div>
+
+<div class="menuSection">
+
+<h3>Settings</h3>
+
+<button class="menuButton" data-page="settings">
+Settings
+</button>
+
+<button class="menuButton" data-page="about">
+About
+</button>
+
+</div>
+
+</nav>
+
+<main id="content">
+
+<section id="dashboard">
+
+<h2>Dashboard</h2>
+<div class="dashboardGrid">
+
+<div class="card">
+
+<h3>Battery</h3>
+
+<h1 id="dashBattery">110Ah AGM</h1>
+
+<p id="dashRuntime">
+Runtime Unknown
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Solar</h3>
+
+<h1 id="dashSolar">
+100W
+</h1>
+
+<p id="dashSolarToday">
+0Wh Today
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Consumption</h3>
+
+<h1 id="dashUsage">
+0Wh
+</h1>
+
+<p>
+Daily Usage
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Appliances</h3>
+
+<h1 id="dashAppliances">
+0
+</h1>
+
+<p>
+Configured
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h3>Today's Energy</h3>
+
+<table class="summaryTable">
+
+<tr>
+
+<td>Battery Capacity</td>
+
+<td id="summaryCapacity">110Ah</td>
+
+</tr>
+
+<tr>
+
+<td>Solar Input</td>
+
+<td id="summarySolar">0Wh</td>
+
+</tr>
+
+<tr>
+
+<td>Daily Usage</td>
+
+<td id="summaryUsage">0Wh</td>
+
+</tr>
+
+<tr>
+
+<td>Estimated Runtime</td>
+
+<td id="summaryRuntime">--</td>
+
+</tr>
+
+</table>
+
+</div>
+
+<div class="card">
+
+<h3>Quick Launch</h3>
+
+<button class="quickButton" data-page="runtime">
+Battery Runtime Calculator
+</button>
+
+<button class="quickButton" data-page="solarSize">
+Solar Size Calculator
+</button>
+
+<button class="quickButton" data-page="inverter">
+Inverter Calculator
+</button>
+
+<button class="quickButton" data-page="soc">
+Battery State of Charge
+</button>
+
+</div>
+
+
+
+<div class="welcome">
+
+<h2>Welcome to CamperPower Pro</h2>
+
+<p>
+
+CamperPower Pro is a comprehensive suite of tools designed for campervan and motorhome owners. Use the navigation menu to access calculators for battery runtime, solar sizing, inverter selection, charging times, voltage drop, cable sizing, and much more.
+
+</p>
+
+<p>
+
+The Battery Runtime Calculator is the flagship tool, featuring advanced modelling that takes into account battery chemistry, battery age, temperature, solar charging, alternator charging, inverter efficiency, cable losses, and appliance duty cycles.
+
+</p>
+
+</div>
+
+</section>
+
+</main>
+
+</div>
+
+<footer>
+
+<div>
+
+CamperPower Pro Version 1.0
+
+</div>
+
+<div>
+
+© 2026 CamperPower
+
+</div>
+
+</footer>
+
+</div>
+
+
+<script src="js/calculations.js"></script>
+<script src="data/appliances.js"></script>
+<script src="js/vehicle.js"></script>
+<script src="js/runtime.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+
+</html>

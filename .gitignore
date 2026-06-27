@@ -1,0 +1,9 @@
+# Backup files
+*.bak
+
+# VS Code settings
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
