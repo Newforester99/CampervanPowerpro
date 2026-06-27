@@ -12,9 +12,9 @@ window.addEventListener("load", () => {
     console.log("CamperPower Pro started");
 
     // Load saved vehicle
-    if (typeof Vehicle !== "undefined") {
-        Vehicle.load();
-    }
+    //if (typeof Vehicle !== "undefined") {
+   //     Vehicle.load();
+    //}
 
     // Hide loading screen
     const loading = document.getElementById("loadingScreen");
@@ -46,6 +46,10 @@ window.addEventListener("load", () => {
 
                 case "runtime":
                     RuntimeCalculator.show();
+                    break;
+
+                case "vehicle":
+                    Vehicle.show();
                     break;
 
                 default:
