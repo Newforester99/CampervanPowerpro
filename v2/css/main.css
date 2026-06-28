@@ -1,0 +1,43 @@
+body{
+    font-family:Arial,sans-serif;
+    margin:0;
+    background:#f4f4f4;
+}
+
+header{
+    background:#1f4d7a;
+    color:white;
+    padding:20px;
+}
+
+nav{
+    background:#ddd;
+    padding:10px;
+}
+
+button{
+    padding:10px 20px;
+    margin-right:10px;
+    cursor:pointer;
+}
+
+#content{
+    padding:20px;
+}
+.dashboard{
+
+    border-collapse:collapse;
+
+    width:500px;
+
+    max-width:100%;
+
+}
+
+.dashboard td{
+
+    border:1px solid #cccccc;
+
+    padding:10px;
+
+}
