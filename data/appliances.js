@@ -1,5 +1,5 @@
 "use strict";
-const APPLIANCES = [
+const ApplianceLibrary = [
 
     {
         id: 1,

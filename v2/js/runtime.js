@@ -446,12 +446,6 @@ type="number">
     document.getElementById("usableWh").textContent =
         result.usableWh.toFixed(0) + " Wh";
 
-    document.getElementById("solarWh").textContent =
-        result.solarWh.toFixed(0) + " Wh";
-
-    document.getElementById("netWh").textContent =
-        result.netDailyWh.toFixed(0) + " Wh";
-
     document.getElementById("runtimeDays").textContent =
         result.runtimeDays.toFixed(2) + " Days";
 
